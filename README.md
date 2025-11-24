@@ -1,2 +1,2 @@
 Actividad 3
-NO. carnet 24000803
+NO. carne 24000803
